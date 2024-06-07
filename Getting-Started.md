@@ -1,11 +1,15 @@
 # Requirements
 - PHP 8.X
-- Composer
+- Composer 2.X
+- Node.js 20.X
 
 # Install dependencies
 On root path. Follow this command.
 ```bash
 composer install
+```
+```bash
+npm i
 ```
 
 # Setup environment configuration
@@ -21,4 +25,16 @@ If you want to change to another database engine like `mysql` you can change `DB
 On root path. Run the following command.
 ```bash
 php artisan migrate
+```
+
+# Build static assets on development build
+On root path. Follow this command.
+```bash
+npm run dev
+```
+
+# Run project
+On root path. Follow this command.
+```bash
+php artisan serve
 ```
